@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@theme {
+  --color-s0: #1e1e1e;
+  --color-s1: #252525;
+  --color-s2: #323232;
+  --color-s3: #444444;
+  --color-accent: #2d8ceb;
+}
+html, body, #root { height: 100%; margin: 0; overflow: hidden; }
+body { background: #1e1e1e; color: #d4d4d4; font: 12px/1.4 "Segoe UI", system-ui, sans-serif; user-select: none; }
+input, select { background: #1e1e1e; border: 1px solid #444; border-radius: 3px; padding: 2px 6px; color: #eee; outline: none; }
+input:focus, select:focus { border-color: #2d8ceb; }
+input[type=range], input[type=checkbox] { padding: 0; accent-color: #2d8ceb; }

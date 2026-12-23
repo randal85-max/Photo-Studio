@@ -1,0 +1,14 @@
+VSVersionInfo(
+  ffi=FixedFileInfo(filevers=(2,0,0,0), prodvers=(2,0,0,0)),
+  kids=[
+    StringFileInfo([StringTable('040904B0', [
+      StringStruct('CompanyName', 'CA Randal Rodrigues'),
+      StringStruct('FileDescription', 'PhotoStudio - Developed by CA Randal Rodrigues'),
+      StringStruct('FileVersion', '2.0.0'),
+      StringStruct('LegalCopyright', 'Developed by CA Randal Rodrigues'),
+      StringStruct('OriginalFilename', 'PhotoStudio.exe'),
+      StringStruct('ProductName', 'PhotoStudio'),
+      StringStruct('ProductVersion', '2.0.0')])]),
+    VarFileInfo([VarStruct('Translation', [1033, 1200])])
+  ]
+)
